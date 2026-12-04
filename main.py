@@ -6,10 +6,17 @@ hide_debug_information()
 set_website_title("Weighted Decision Matrix Calculator")
 set_website_framed(False)
 set_site_information(author="Evelynn Hansen",
-                     description="",
-                     sources=["", ""],
-                     planning=[],
-                     links=[],
+                     description="""A decision matrix calcualtor that guides users
+                                  through the process of deciding between difficult
+                                  options based on weighted criteria.""",
+                     sources=["https://nanoglobals.com/tools/decision-matrix/", 
+                              "https://ilovefreesw.github.io/WeightedDecisionMatrix/",
+                             "https://calcimator.com/calculators/math-statistics/decision-matrix"],
+                     planning=["Final Project 0_ Pick a Project.pdf", 
+                              "Final Project 1_ Design.pdf",
+                              "Final Project 3_ Feedback.pdf",
+                              "Final Project 4_ Update.pdf"],
+                     links=["https://github.com/evhansen-oss/wgt-decision-matrix-calculator.git"],
                      server=None)
 
 set_website_style("terminal")
